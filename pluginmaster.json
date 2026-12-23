@@ -1,0 +1,29 @@
+[
+  {
+    "Author": "Maze",
+    "Name": "Lilith's Gathering Journal",
+    "InternalName": "LilithGatheringJournal",
+    "AssemblyVersion": "0.14.43.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Punchline": "You're in my diary >:c Who invited you?",
+    "Description": "My personal plugin because I'm lazy and didn't want to open several things at once.\n\nLook in Dependencies for what plugins you need and instructions.\n\nThis is basically my fucking diary.\nYou're in my diary >:c Who invited you?",
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "Tags": [
+      "gathering",
+      "crafting",
+      "materials"
+    ],
+    "RepoUrl": "https://github.com/MAZE-mods/LilithGatheringJournal",
+    "IconUrl": "https://raw.githubusercontent.com/MAZE-mods/LilithGatheringJournal/main/icon.png",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "DownloadLinkInstall": "https://github.com/MAZE-mods/LilithGatheringJournal/releases/download/v0.14.43/LilithGatheringJournal-0.14.43.0-release.zip",
+    "DownloadLinkUpdate": "https://github.com/MAZE-mods/LilithGatheringJournal/releases/download/v0.14.43/LilithGatheringJournal-0.14.43.0-release.zip",
+    "LastUpdate": 1798063287,
+    "Changelog": "Material hunts now recognize every documented creature that drops the requested item, within the configured local detection radius and selected zone. Creatures sharing a drop can use the same saved patrol in that zone without duplicate route records; existing routes remain intact. Beast Index entries and individual kill tracking remain separate. Added a Beast Index monster-level filter based on locally observed levels; unrecorded creatures remain visible under All levels and Unknown levels."
+  }
+]
