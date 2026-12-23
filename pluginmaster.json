@@ -1,0 +1,29 @@
+[
+  {
+    "Author": "Maze",
+    "Name": "Lilith's Gathering Journal",
+    "InternalName": "LilithGatheringJournal",
+    "AssemblyVersion": "0.14.30.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Punchline": "You're in my diary >:c Who invited you?",
+    "Description": "My personal plugin because I'm lazy and didn't want to open several things at once.\n\nLook in Dependencies for what plugins you need and instructions.\n\nThis is basically my fucking diary.\nYou're in my diary >:c Who invited you?",
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "Tags": [
+      "gathering",
+      "crafting",
+      "materials"
+    ],
+    "RepoUrl": "https://github.com/MAZE-mods/LilithGatheringJournal",
+    "IconUrl": "https://raw.githubusercontent.com/MAZE-mods/LilithGatheringJournal/main/icon.png",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "DownloadLinkInstall": "https://github.com/MAZE-mods/LilithGatheringJournal/releases/download/v0.14.30/LilithGatheringJournal-0.14.30.0-release.zip",
+    "DownloadLinkUpdate": "https://github.com/MAZE-mods/LilithGatheringJournal/releases/download/v0.14.30/LilithGatheringJournal-0.14.30.0-release.zip",
+    "LastUpdate": 1798026168,
+    "Changelog": "Beast Drops now includes Crafter and ten-level recipe brackets (1–10 through 91–100), plus a Crafting items checkbox. Filters use actual indexed recipe ingredients and combine with the existing region, zone and search filters. Beast Index remains unchanged. Knapsack uses inverted Journal Items/Other Items tabs, and places the bold item count beside Clear selection, followed by NPC value with gil purse directly above it. All inverted Gathering Log, Bestiary and Knapsack controls now mirror both themes: tan with dark ink in Night mode, dark brown with cream ink in Day mode; main tabs and warning colors are unchanged."
+  }
+]
