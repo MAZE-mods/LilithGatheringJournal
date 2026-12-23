@@ -3,7 +3,7 @@
     "Author": "Maze",
     "Name": "Lilith's Gathering Journal",
     "InternalName": "LilithGatheringJournal",
-    "AssemblyVersion": "0.14.24.0",
+    "AssemblyVersion": "0.14.25.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "You're in my diary >:c Who invited you?",
@@ -21,9 +21,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/MAZE-mods/LilithGatheringJournal/releases/download/v0.14.24/LilithGatheringJournal-0.14.24.0-release.zip",
-    "DownloadLinkUpdate": "https://github.com/MAZE-mods/LilithGatheringJournal/releases/download/v0.14.24/LilithGatheringJournal-0.14.24.0-release.zip",
-    "LastUpdate": 1798008635,
-    "Changelog": "Removed the obsolete NA Cloud DC (Beta) from Travel destinations. Regular data centers and saved locations remain unchanged."
+    "DownloadLinkInstall": "https://github.com/MAZE-mods/LilithGatheringJournal/releases/download/v0.14.25/LilithGatheringJournal-0.14.25.0-release.zip",
+    "DownloadLinkUpdate": "https://github.com/MAZE-mods/LilithGatheringJournal/releases/download/v0.14.25/LilithGatheringJournal-0.14.25.0-release.zip",
+    "LastUpdate": 1798014869,
+    "Changelog": "Gathering Log now has six gathering-method tabs, compact level filtering, and collapsible Collectables, Regional Folklore and Sidequests. Original journal colors retained; new sub-tabs use tan and dark text."
   }
 ]
