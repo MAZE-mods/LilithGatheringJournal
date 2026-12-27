@@ -1,0 +1,29 @@
+[
+  {
+    "Author": "Maze",
+    "Name": "Lilith's Gathering Journal",
+    "InternalName": "LilithGatheringJournal",
+    "AssemblyVersion": "0.14.62.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Punchline": "You're in my diary >:c Who invited you?",
+    "Description": "My personal plugin because I'm lazy and didn't want to open several things at once.\n\nLook in Dependencies for what plugins you need and instructions.\n\nThis is basically my fucking diary.\nYou're in my diary >:c Who invited you?",
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "Tags": [
+      "gathering",
+      "crafting",
+      "materials"
+    ],
+    "RepoUrl": "https://github.com/MAZE-mods/LilithGatheringJournal",
+    "IconUrl": "https://raw.githubusercontent.com/MAZE-mods/LilithGatheringJournal/main/icon.png?v=0.14.54",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "DownloadLinkInstall": "https://github.com/MAZE-mods/LilithGatheringJournal/releases/download/v0.14.62/LilithGatheringJournal-0.14.62.0-release.zip",
+    "DownloadLinkUpdate": "https://github.com/MAZE-mods/LilithGatheringJournal/releases/download/v0.14.62/LilithGatheringJournal-0.14.62.0-release.zip",
+    "LastUpdate": 1798388743,
+    "Changelog": "Fixed the To-do List button in Fieldwork so it uses the same visible chocolate button styling as Skip Nodes and Clear Queue in every Day Mode variant. Night Mode retains its existing cream To-do List button. All other colors, layout, features and saved preferences remain unchanged. Removed the hover information popup from the Fieldwork crafting Priority dropdown in both Day and Night Mode. Priority options and behavior are unchanged."
+  }
+]
