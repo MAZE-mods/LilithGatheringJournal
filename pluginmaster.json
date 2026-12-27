@@ -1,0 +1,29 @@
+[
+  {
+    "Author": "Maze",
+    "Name": "Lilith's Gathering Journal",
+    "InternalName": "LilithGatheringJournal",
+    "AssemblyVersion": "0.14.60.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Punchline": "You're in my diary >:c Who invited you?",
+    "Description": "My personal plugin because I'm lazy and didn't want to open several things at once.\n\nLook in Dependencies for what plugins you need and instructions.\n\nThis is basically my fucking diary.\nYou're in my diary >:c Who invited you?",
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "Tags": [
+      "gathering",
+      "crafting",
+      "materials"
+    ],
+    "RepoUrl": "https://github.com/MAZE-mods/LilithGatheringJournal",
+    "IconUrl": "https://raw.githubusercontent.com/MAZE-mods/LilithGatheringJournal/main/icon.png?v=0.14.54",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "DownloadLinkInstall": "https://github.com/MAZE-mods/LilithGatheringJournal/releases/download/v0.14.60/LilithGatheringJournal-0.14.60.0-release.zip",
+    "DownloadLinkUpdate": "https://github.com/MAZE-mods/LilithGatheringJournal/releases/download/v0.14.60/LilithGatheringJournal-0.14.60.0-release.zip",
+    "LastUpdate": 1798379119,
+    "Changelog": "Restored a warmer Antique Cream Day Mode (85% of the original cream, #A79882), with darker content panels, distinct table rows, gold separators and clearer text. Added light toasted-brown button highlights (#866B49), stronger outlines and clearer selected navigation states in Day Mode. Matched the optional Protan, Deutan, Tritan and Monochrome Day Mode paper brightness to Antique Cream while preserving distinct accessible palettes. Right-click the wolf icon to choose Bloodmoon red, brighter Ruby red or Split Red; left-click still cycles the portraits. Split Red places the brighter red behind Brutus and the darker red behind Marie, including the Fated portrait. Portrait background preferences save independently of the selected portrait and theme. The original gold border placement, wolf art and cleaned Brutus edges are preserved. Dependencies > Instruction Manual > GatherBuddy Reborn: added contrasting, automatically sized Crystal Gathering and Gathering Collectables preset cards in both themes. Moved Copy Crystal Preset and Open GBR directly beneath Crystal Gathering, with narrow-window wrapping; retained all instructions and existing copy/open behavior. Added explicit Match, Review and Required mismatch labels to live recommended-setting statuses rather than relying on color alone. The primary Night Mode palette, all game functionality, and existing settings remain unchanged; intentionally inverted controls now use the updated opposite-theme colors."
+  }
+]
